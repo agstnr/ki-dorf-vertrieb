@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Content-Security-Policy: nur Dateien aus diesem Ordner, keine Verbindung nach außen, kein Inline-Skript, kein eval.
+     Auf GitHub Pages lassen sich keine eigenen HTTP-Köpfe setzen, darum steht die Regel hier. frame-ancestors wirkt in einem meta-Element nicht. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="KI-Dorf Vertrieb: Begleitspiel zum Modul KI im B2B-Vertrieb. Läuft ohne Konto und ohne Tracking.">
+<title>KI-Dorf Vertrieb</title>
+<link rel="icon" href="bild/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip" href="#app">Zum Inhalt springen</a>
+<header class="topbar">
+  <a class="brand" href="#dorf" aria-label="KI-Dorf Vertrieb, zum Dorf"><img class="logo-hell" src="bild/logo-hell.svg" alt="Aisha Gstöttner" width="743" height="225"><img class="logo-dunkel" src="bild/logo-dunkel.svg" alt="Aisha Gstöttner" width="743" height="225"></a>
+  <nav class="tabs" aria-label="Bereiche">
+    <a href="#dorf" data-tab="dorf">Dorf</a>
+    <a href="#bibliothek" data-tab="bibliothek">Bibliothek</a>
+    <a href="#fortschritt" data-tab="fortschritt">Fortschritt</a>
+  </nav>
+  <div class="tools">
+    <button type="button" class="toolbtn" id="btnHelp">Hilfe</button>
+    <button type="button" class="toolbtn" id="btnPause" aria-pressed="false">Pause</button>
+    <button type="button" class="toolbtn" id="btnMenu">Menü</button>
+  </div>
+</header>
+<main id="app" class="wrap" tabindex="-1">
+  <noscript><p>Das KI-Dorf braucht JavaScript.</p></noscript>
+</main>
+<p class="sr" id="live" role="status" aria-live="polite"></p>
+<div class="toast" id="toast" hidden></div>
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <div class="dlghead"><h2 id="dlgTitle" tabindex="-1"></h2><button type="button" class="toolbtn" id="dlgClose" aria-label="Schließen">✕</button></div>
+  <div id="dlgBody"></div>
+</dialog>
+<script src="vendor/three.kd.js"></script>
+<script src="daten/woche1.js"></script>
+<script src="daten/woche2.js"></script>
+<script src="daten/woche3.js"></script>
+<script src="daten/woche4.js"></script>
+<script src="daten/dorf.js"></script>
+<script src="daten/prompts.js"></script>
+<script src="daten/bibliothek.js"></script>
+<script src="js/kern.js"></script>
+<script src="js/figuren.js"></script>
+<script src="js/aufgaben.js"></script>
+<script src="js/welt.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
