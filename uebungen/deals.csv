@@ -1,0 +1,11 @@
+﻿Deal-ID;Firma;Kontakt-ID;Buyer Persona;Phase;EUR;Tage in Phase;Tage ohne Aktivität;Nächster Schritt
+XX-01;XX-Seewald;XX-P1;Head of Sales;Demo;1000;6;4;offen
+XX-02;XX-Seewald;XX-P1;Head of Sales;Angebot;2000;7;2;Termin
+XX-03;XX-Brightfield;XX-P2;CFO;Demo;3000;9;7;Termin
+XX-04;XX-Brightfield;XX-P2;CFO;Angebot;4000;23;20;Termin
+XX-05;XX-Nordwerk;XX-P3;Head of Sales;Demo;5000;24;21;offen
+XX-06;XX-Nordwerk;XX-P3;Head of Sales;Angebot;6000;8;6;Termin
+XX-07;XX-Kanalblick;XX-P4;CFO;Demo;7000;2;1;Termin
+XX-08;XX-Kanalblick;XX-P4;CFO;Angebot;8000;4;3;Termin
+XX-09;XX-Westfeld;XX-P5;Head of Sales;Gewonnen;9000;11;7;Termin
+XX-10;XX-Westfeld;XX-P5;Head of Sales;Verloren;10000;15;12;Termin
